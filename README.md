@@ -1,6 +1,6 @@
 # incident-service
 
-A small incident management REST API project. Support agents raise incidents, assign them
+An incident management REST API project. Support agents raise incidents, assign them
 to a team, and move them through a status workflow. Every incident has a priority
 from P1 to P4, and the support contract sets a resolution target for each priority.
 
